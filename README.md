@@ -33,5 +33,3 @@ Sou desenvolvedor backend com experiência em Java, Spring. Venho aprimorando mi
     <img src="https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE" alt="insomnia"/>
     <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="ubuntu"/>
 </div><br />
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vitoralveschaves&layout=compact)
